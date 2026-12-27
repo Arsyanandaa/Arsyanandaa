@@ -7,7 +7,7 @@
 </p>
 
 <h1 align="center">Mahligai Arsya Nanda</h1>
-<h3 align="center">Mobile Developer · React Native · Expo</h3>
+<h3 align="center">Mobile Developer · React Native · Expo · Bloodstrike</h3>
 
 <p align="center">
   <a href="mailto:arsyanandaa10@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white"/></a>
